@@ -21,4 +21,10 @@ same for assets.
 this deletes lots of possibilities in backdoor and serversiding
 most serverside distributors have quit exacly because the source code could be found and reverse engenieered
 # Trademark
-SOON
+After a long research the best way i found was to reconstruct wording such as require, http and other stuff that the # quote on quote sayed
+after a while i fully understood that theres exacly few ways and even big serversiding providers hide these methods as treadmarks even thought we fully dont know if their backdoor is even published in the toolbox
+# Contribute
+if any of you had some past or even want to make some more research even with advanced researching artificial intelligence, it would be nice to DM me personally
+user:
+ales04718
+if successful ways will be provided to me ill make sure to reward with lifetime access without any keysystem or other stuff 
